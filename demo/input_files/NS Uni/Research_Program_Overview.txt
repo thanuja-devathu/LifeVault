@@ -1,0 +1,18 @@
+NORTHSTAR UNIVERSITY - COMPUTING RESEARCH OVERVIEW
+Fictional information sheet for LifeVault testing
+
+The School of Computing organizes graduate project opportunities around several broad areas: information retrieval, data systems, artificial intelligence, trustworthy software and human-centered computing. Students select a project topic in consultation with an academic supervisor.
+
+INFORMATION RETRIEVAL
+Projects in information retrieval investigate how systems organize, rank and retrieve information from large collections of text and documents. Example topics include keyword ranking, semantic search, hybrid retrieval, relevance feedback and search evaluation. Students may compare retrieval methods using a labelled query set and metrics such as Precision at K, Recall at K and Mean Reciprocal Rank.
+
+DATA SYSTEMS
+Data systems projects may cover database indexing, query processing, data quality, distributed storage concepts and efficient access to structured or semi-structured information. Students are expected to explain the design trade-offs and evaluate system behavior using repeatable tests.
+
+ARTIFICIAL INTELLIGENCE
+AI projects may include natural-language processing, document classification, text embeddings and grounded question answering. A generated answer should be checked against its supporting evidence. A system should clearly indicate when the indexed collection does not contain enough information to answer a question.
+
+PROJECT EXPECTATIONS
+The applied graduate project is worth 6 credits. A typical project includes a problem statement, design rationale, implementation, testing, evaluation and a final technical report. The final presentation is expected to explain the approach, experimental results, limitations and possible future improvements.
+
+This information sheet is fictional. It is intended to provide related terminology for semantic retrieval tests and is not an official university publication.

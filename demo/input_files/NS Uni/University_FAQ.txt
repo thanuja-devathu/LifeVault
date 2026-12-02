@@ -1,0 +1,25 @@
+NORTHSTAR UNIVERSITY - GRADUATE ADMISSIONS FAQ
+Fall 2027 | Fictional test document
+
+Q: When does the Master of Science in Computer Science program begin?
+A: The Fall 2027 program begins on August 30, 2027. New-student orientation is scheduled for August 23, 2027.
+
+Q: How many credits are required to complete the degree?
+A: The degree requires 30 credits: 24 credits of coursework and a 6-credit applied graduate project. The coursework-and-project pathway does not require a traditional master's thesis.
+
+Q: How many recommendation letters are required for admission?
+A: Two recommendation letters are required. At least one academic referee is recommended.
+
+Q: Is the application fee refundable?
+A: No. The 90 USD application processing fee is non-refundable after the application is submitted.
+
+Q: When should applicants expect an admission decision?
+A: The department expects to begin releasing Fall 2027 decisions from March 15, 2027. Individual decisions may be released later depending on application review.
+
+Q: Does the scholarship cover living expenses?
+A: No. The Northstar Graduate Merit Scholarship is a 25% tuition waiver for the first academic year. It does not cover accommodation, meals, travel, books, health insurance or other personal expenses.
+
+Q: Where should applicants upload their documents?
+A: Applicants should upload documents through the fictional Northstar applicant portal. The original files should be legible and should not be password-protected.
+
+NOTE: Northstar University and all details in this FAQ are fictional. This content is created only to test document ingestion and retrieval in LifeVault.

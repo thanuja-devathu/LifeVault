@@ -1,0 +1,428 @@
+{
+  "name": "LifeVault_Diverse_Retrieval_v2",
+  "description": "30 hand-labelled queries across exact identifiers, paraphrases, shared facts, OCR, spreadsheets, technical text and image descriptions. Labels reflect the indexed 10-file corpus; photo descriptions are AI-generated and must be checked against the images.",
+  "queries": [
+    {
+      "query": "NSU-MSE-03",
+      "category": "exact_identifier",
+      "notes": null,
+      "filters": null,
+      "relevant_document_ids": [
+        "3b1f53ca-3d77-464e-9eda-069c7140f705"
+      ],
+      "relevant_filenames": [
+        "Northstar_University_Program_Data.xlsx"
+      ],
+      "relevant_chunk_ids": []
+    },
+    {
+      "query": "TL-003",
+      "category": "exact_identifier",
+      "notes": null,
+      "filters": null,
+      "relevant_document_ids": [
+        "3b1f53ca-3d77-464e-9eda-069c7140f705"
+      ],
+      "relevant_filenames": [
+        "Northstar_University_Program_Data.xlsx"
+      ],
+      "relevant_chunk_ids": []
+    },
+    {
+      "query": "NSU-SCH-02",
+      "category": "exact_identifier",
+      "notes": null,
+      "filters": null,
+      "relevant_document_ids": [
+        "3b1f53ca-3d77-464e-9eda-069c7140f705"
+      ],
+      "relevant_filenames": [
+        "Northstar_University_Program_Data.xlsx"
+      ],
+      "relevant_chunk_ids": []
+    },
+    {
+      "query": "DOC-007",
+      "category": "exact_identifier",
+      "notes": null,
+      "filters": null,
+      "relevant_document_ids": [
+        "3b1f53ca-3d77-464e-9eda-069c7140f705"
+      ],
+      "relevant_filenames": [
+        "Northstar_University_Program_Data.xlsx"
+      ],
+      "relevant_chunk_ids": []
+    },
+    {
+      "query": "graduate-admissions@northstar.example",
+      "category": "exact_identifier",
+      "notes": null,
+      "filters": null,
+      "relevant_document_ids": [
+        "29ce3f37-8ec3-4e21-b008-0b18dccb2f1e"
+      ],
+      "relevant_filenames": [
+        "MSCS_Admission_Guide.pdf"
+      ],
+      "relevant_chunk_ids": []
+    },
+    {
+      "query": "scholarships@northstar.example",
+      "category": "exact_identifier",
+      "notes": null,
+      "filters": null,
+      "relevant_document_ids": [
+        "7bc35a05-df3d-4d28-bfe1-4c749ed5b3c7"
+      ],
+      "relevant_filenames": [
+        "Scholarship_Policy.docx"
+      ],
+      "relevant_chunk_ids": []
+    },
+    {
+      "query": "financial aid does not pay for housing and food",
+      "category": "paraphrase",
+      "notes": null,
+      "filters": null,
+      "relevant_document_ids": [
+        "7bc35a05-df3d-4d28-bfe1-4c749ed5b3c7",
+        "94431de2-ac4f-4e41-962f-1992a44bab0c"
+      ],
+      "relevant_filenames": [
+        "Scholarship_Policy.docx",
+        "University_FAQ.txt"
+      ],
+      "relevant_chunk_ids": []
+    },
+    {
+      "query": "can the tuition discount be renewed automatically after the first year",
+      "category": "paraphrase",
+      "notes": null,
+      "filters": null,
+      "relevant_document_ids": [
+        "7bc35a05-df3d-4d28-bfe1-4c749ed5b3c7"
+      ],
+      "relevant_filenames": [
+        "Scholarship_Policy.docx"
+      ],
+      "relevant_chunk_ids": []
+    },
+    {
+      "query": "graduate program without a master's thesis",
+      "category": "paraphrase",
+      "notes": null,
+      "filters": null,
+      "relevant_document_ids": [
+        "29ce3f37-8ec3-4e21-b008-0b18dccb2f1e",
+        "94431de2-ac4f-4e41-962f-1992a44bab0c"
+      ],
+      "relevant_filenames": [
+        "MSCS_Admission_Guide.pdf",
+        "University_FAQ.txt"
+      ],
+      "relevant_chunk_ids": []
+    },
+    {
+      "query": "who guides students in selecting a research project topic",
+      "category": "paraphrase",
+      "notes": null,
+      "filters": null,
+      "relevant_document_ids": [
+        "9b50cc99-81f5-4a5b-9ce0-f0dfe364a42d"
+      ],
+      "relevant_filenames": [
+        "Research_Program_Overview.txt"
+      ],
+      "relevant_chunk_ids": []
+    },
+    {
+      "query": "is money returned after paying to apply",
+      "category": "paraphrase",
+      "notes": null,
+      "filters": null,
+      "relevant_document_ids": [
+        "29ce3f37-8ec3-4e21-b008-0b18dccb2f1e",
+        "94431de2-ac4f-4e41-962f-1992a44bab0c"
+      ],
+      "relevant_filenames": [
+        "MSCS_Admission_Guide.pdf",
+        "University_FAQ.txt"
+      ],
+      "relevant_chunk_ids": []
+    },
+    {
+      "query": "higher degree with software architecture testing and four project credits",
+      "category": "paraphrase",
+      "notes": null,
+      "filters": null,
+      "relevant_document_ids": [
+        "3b1f53ca-3d77-464e-9eda-069c7140f705"
+      ],
+      "relevant_filenames": [
+        "Northstar_University_Program_Data.xlsx"
+      ],
+      "relevant_chunk_ids": []
+    },
+    {
+      "query": "when does the fall term begin August 30 2027",
+      "category": "shared_facts",
+      "notes": null,
+      "filters": null,
+      "relevant_document_ids": [
+        "29ce3f37-8ec3-4e21-b008-0b18dccb2f1e",
+        "3b1f53ca-3d77-464e-9eda-069c7140f705",
+        "94431de2-ac4f-4e41-962f-1992a44bab0c"
+      ],
+      "relevant_filenames": [
+        "MSCS_Admission_Guide.pdf",
+        "Northstar_University_Program_Data.xlsx",
+        "University_FAQ.txt"
+      ],
+      "relevant_chunk_ids": []
+    },
+    {
+      "query": "two recommendation letters for graduate admission",
+      "category": "shared_facts",
+      "notes": null,
+      "filters": null,
+      "relevant_document_ids": [
+        "29ce3f37-8ec3-4e21-b008-0b18dccb2f1e",
+        "3b1f53ca-3d77-464e-9eda-069c7140f705",
+        "94431de2-ac4f-4e41-962f-1992a44bab0c",
+        "a04e3ddb-7341-4cb3-a7a6-f04f1ec3b3a5"
+      ],
+      "relevant_filenames": [
+        "Admission_Checklist.png",
+        "MSCS_Admission_Guide.pdf",
+        "Northstar_University_Program_Data.xlsx",
+        "University_FAQ.txt"
+      ],
+      "relevant_chunk_ids": []
+    },
+    {
+      "query": "graduate merit scholarship 25 percent waiver first academic year",
+      "category": "shared_facts",
+      "notes": null,
+      "filters": null,
+      "relevant_document_ids": [
+        "3b1f53ca-3d77-464e-9eda-069c7140f705",
+        "7bc35a05-df3d-4d28-bfe1-4c749ed5b3c7",
+        "94431de2-ac4f-4e41-962f-1992a44bab0c"
+      ],
+      "relevant_filenames": [
+        "Northstar_University_Program_Data.xlsx",
+        "Scholarship_Policy.docx",
+        "University_FAQ.txt"
+      ],
+      "relevant_chunk_ids": []
+    },
+    {
+      "query": "six credit applied graduate project",
+      "category": "shared_facts",
+      "notes": null,
+      "filters": null,
+      "relevant_document_ids": [
+        "29ce3f37-8ec3-4e21-b008-0b18dccb2f1e",
+        "3b1f53ca-3d77-464e-9eda-069c7140f705",
+        "94431de2-ac4f-4e41-962f-1992a44bab0c",
+        "9b50cc99-81f5-4a5b-9ce0-f0dfe364a42d"
+      ],
+      "relevant_filenames": [
+        "MSCS_Admission_Guide.pdf",
+        "Northstar_University_Program_Data.xlsx",
+        "Research_Program_Overview.txt",
+        "University_FAQ.txt"
+      ],
+      "relevant_chunk_ids": []
+    },
+    {
+      "query": "passport identity page transcripts resume checklist",
+      "category": "ocr",
+      "notes": null,
+      "filters": null,
+      "relevant_document_ids": [
+        "29ce3f37-8ec3-4e21-b008-0b18dccb2f1e",
+        "3b1f53ca-3d77-464e-9eda-069c7140f705",
+        "a04e3ddb-7341-4cb3-a7a6-f04f1ec3b3a5"
+      ],
+      "relevant_filenames": [
+        "Admission_Checklist.png",
+        "MSCS_Admission_Guide.pdf",
+        "Northstar_University_Program_Data.xlsx"
+      ],
+      "relevant_chunk_ids": []
+    },
+    {
+      "query": "one-page portfolio individual contribution tools evaluation results",
+      "category": "ocr",
+      "notes": null,
+      "filters": null,
+      "relevant_document_ids": [
+        "2c042ee3-3fbe-401f-b27f-a8422989c403"
+      ],
+      "relevant_filenames": [
+        "Scanned_Admission_Notice.pdf"
+      ],
+      "relevant_chunk_ids": []
+    },
+    {
+      "query": "portfolio January 22 2027 PDF 10 MB",
+      "category": "ocr",
+      "notes": null,
+      "filters": null,
+      "relevant_document_ids": [
+        "2c042ee3-3fbe-401f-b27f-a8422989c403",
+        "3b1f53ca-3d77-464e-9eda-069c7140f705"
+      ],
+      "relevant_filenames": [
+        "Northstar_University_Program_Data.xlsx",
+        "Scanned_Admission_Notice.pdf"
+      ],
+      "relevant_chunk_ids": []
+    },
+    {
+      "query": "PNG JPG accepted checklist image formats",
+      "category": "ocr",
+      "notes": null,
+      "filters": null,
+      "relevant_document_ids": [
+        "a04e3ddb-7341-4cb3-a7a6-f04f1ec3b3a5"
+      ],
+      "relevant_filenames": [
+        "Admission_Checklist.png"
+      ],
+      "relevant_chunk_ids": []
+    },
+    {
+      "query": "research award 40 percent 9 CGPA",
+      "category": "spreadsheet",
+      "notes": null,
+      "filters": null,
+      "relevant_document_ids": [
+        "3b1f53ca-3d77-464e-9eda-069c7140f705"
+      ],
+      "relevant_filenames": [
+        "Northstar_University_Program_Data.xlsx"
+      ],
+      "relevant_chunk_ids": []
+    },
+    {
+      "query": "need-based financial review 7.5 15 percent one semester",
+      "category": "spreadsheet",
+      "notes": null,
+      "filters": null,
+      "relevant_document_ids": [
+        "3b1f53ca-3d77-464e-9eda-069c7140f705"
+      ],
+      "relevant_filenames": [
+        "Northstar_University_Program_Data.xlsx"
+      ],
+      "relevant_chunk_ids": []
+    },
+    {
+      "query": "doctoral research proposal three recommendation letters application fee 110",
+      "category": "spreadsheet",
+      "notes": null,
+      "filters": null,
+      "relevant_document_ids": [
+        "3b1f53ca-3d77-464e-9eda-069c7140f705"
+      ],
+      "relevant_filenames": [
+        "Northstar_University_Program_Data.xlsx"
+      ],
+      "relevant_chunk_ids": []
+    },
+    {
+      "query": "statistical learning data engineering applied analytics",
+      "category": "spreadsheet",
+      "notes": null,
+      "filters": null,
+      "relevant_document_ids": [
+        "3b1f53ca-3d77-464e-9eda-069c7140f705"
+      ],
+      "relevant_filenames": [
+        "Northstar_University_Program_Data.xlsx"
+      ],
+      "relevant_chunk_ids": []
+    },
+    {
+      "query": "how can we measure the quality of ranked search results",
+      "category": "technical",
+      "notes": null,
+      "filters": null,
+      "relevant_document_ids": [
+        "9b50cc99-81f5-4a5b-9ce0-f0dfe364a42d"
+      ],
+      "relevant_filenames": [
+        "Research_Program_Overview.txt"
+      ],
+      "relevant_chunk_ids": []
+    },
+    {
+      "query": "retrieval relevance feedback semantic search and keyword ranking",
+      "category": "technical",
+      "notes": null,
+      "filters": null,
+      "relevant_document_ids": [
+        "9b50cc99-81f5-4a5b-9ce0-f0dfe364a42d"
+      ],
+      "relevant_filenames": [
+        "Research_Program_Overview.txt"
+      ],
+      "relevant_chunk_ids": []
+    },
+    {
+      "query": "data quality database indexing and query processing projects",
+      "category": "technical",
+      "notes": null,
+      "filters": null,
+      "relevant_document_ids": [
+        "9b50cc99-81f5-4a5b-9ce0-f0dfe364a42d"
+      ],
+      "relevant_filenames": [
+        "Research_Program_Overview.txt"
+      ],
+      "relevant_chunk_ids": []
+    },
+    {
+      "query": "picture of a cyclist riding along a road beneath blue trees",
+      "category": "visual_description",
+      "notes": null,
+      "filters": null,
+      "relevant_document_ids": [
+        "99633468-9527-4df9-8e94-aa5c6aed42dc"
+      ],
+      "relevant_filenames": [
+        "Beautiful_blue_painting.jpg"
+      ],
+      "relevant_chunk_ids": []
+    },
+    {
+      "query": "sunset over mountains with purple flowers in the foreground",
+      "category": "visual_description",
+      "notes": null,
+      "filters": null,
+      "relevant_document_ids": [
+        "f3407fdd-40cd-4d45-9a18-a3ac32028435"
+      ],
+      "relevant_filenames": [
+        "sunset_scene.jpg"
+      ],
+      "relevant_chunk_ids": []
+    },
+    {
+      "query": "forest waterfall flowing over mossy rocks",
+      "category": "visual_description",
+      "notes": null,
+      "filters": null,
+      "relevant_document_ids": [
+        "9f5a9a52-c407-441b-a855-aa9cb738b632"
+      ],
+      "relevant_filenames": [
+        "Greenary.jpg"
+      ],
+      "relevant_chunk_ids": []
+    }
+  ]
+}

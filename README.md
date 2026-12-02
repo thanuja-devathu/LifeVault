@@ -34,10 +34,19 @@ Tesseract and Ollama.
 
 ## Demo
 
-[TO BE PROVIDED: demo video path or public URL]
+Explore LifeVault's end-to-end workflow, including document
+ingestion, collection management, hybrid search, citation-backed
+question answering, retrieval analytics using labelled datasets,
+and system configuration.
 
-The implemented workflow lets a user upload a file, wait for indexing, search its contents and
-open a matching source or ask a question with citations. A demo recording has not been supplied.
+VIDEO_ATTACHMENT_URL
+
+The embedded video is compressed for convenient playback.
+Both the original and compressed recordings are available
+in the [demo](demo/) directory.
+
+**[Download High-Quality Video (45 MB)](demo/lifevault-demo.mp4)** |
+**[Sample Input Files](demo/input_files/)**
 
 ## System Architecture
 

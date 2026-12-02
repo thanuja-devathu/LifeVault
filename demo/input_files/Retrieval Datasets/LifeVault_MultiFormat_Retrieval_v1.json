@@ -1,0 +1,342 @@
+{
+  "name": "LifeVault_MultiFormat_Retrieval_v1",
+  "description": "Evaluation dataset for the fictional Northstar University test corpus. Covers factual, semantic, OCR, cross-document and Excel workbook retrieval. Filenames must exactly match files uploaded to LifeVault.",
+  "queries": [
+    {
+      "query": "What is the application deadline for the Master of Science in Computer Science program?",
+      "category": "factual",
+      "notes": null,
+      "filters": {
+        "file_types": [
+          "pdf"
+        ]
+      },
+      "relevant_document_ids": [
+        "29ce3f37-8ec3-4e21-b008-0b18dccb2f1e"
+      ],
+      "relevant_filenames": [
+        "MSCS_Admission_Guide.pdf"
+      ],
+      "relevant_chunk_ids": []
+    },
+    {
+      "query": "What is the minimum IELTS Writing score required for the MSCS program?",
+      "category": "factual",
+      "notes": null,
+      "filters": {
+        "file_types": [
+          "pdf",
+          "xlsx"
+        ]
+      },
+      "relevant_document_ids": [
+        "29ce3f37-8ec3-4e21-b008-0b18dccb2f1e",
+        "3b1f53ca-3d77-464e-9eda-069c7140f705"
+      ],
+      "relevant_filenames": [
+        "MSCS_Admission_Guide.pdf",
+        "Northstar_University_Program_Data.xlsx"
+      ],
+      "relevant_chunk_ids": []
+    },
+    {
+      "query": "Find the document that explains financial support and tuition assistance for graduate students.",
+      "category": "semantic",
+      "notes": null,
+      "filters": {
+        "file_types": [
+          "docx"
+        ]
+      },
+      "relevant_document_ids": [
+        "7bc35a05-df3d-4d28-bfe1-4c749ed5b3c7"
+      ],
+      "relevant_filenames": [
+        "Scholarship_Policy.docx"
+      ],
+      "relevant_chunk_ids": []
+    },
+    {
+      "query": "What is the minimum CGPA required for the Graduate Merit Scholarship?",
+      "category": "factual",
+      "notes": null,
+      "filters": {
+        "file_types": [
+          "docx",
+          "xlsx"
+        ]
+      },
+      "relevant_document_ids": [
+        "3b1f53ca-3d77-464e-9eda-069c7140f705",
+        "7bc35a05-df3d-4d28-bfe1-4c749ed5b3c7"
+      ],
+      "relevant_filenames": [
+        "Northstar_University_Program_Data.xlsx",
+        "Scholarship_Policy.docx"
+      ],
+      "relevant_chunk_ids": []
+    },
+    {
+      "query": "Which scholarship provides a 40 percent tuition waiver?",
+      "category": "spreadsheet",
+      "notes": null,
+      "filters": {
+        "file_types": [
+          "xlsx"
+        ]
+      },
+      "relevant_document_ids": [
+        "3b1f53ca-3d77-464e-9eda-069c7140f705"
+      ],
+      "relevant_filenames": [
+        "Northstar_University_Program_Data.xlsx"
+      ],
+      "relevant_chunk_ids": []
+    },
+    {
+      "query": "Which program has a four-credit graduate project?",
+      "category": "spreadsheet",
+      "notes": null,
+      "filters": {
+        "file_types": [
+          "xlsx"
+        ]
+      },
+      "relevant_document_ids": [
+        "3b1f53ca-3d77-464e-9eda-069c7140f705"
+      ],
+      "relevant_filenames": [
+        "Northstar_University_Program_Data.xlsx"
+      ],
+      "relevant_chunk_ids": []
+    },
+    {
+      "query": "What are the application deadlines for the MSCS, MDS, and MSE programs?",
+      "category": "spreadsheet",
+      "notes": null,
+      "filters": {
+        "file_types": [
+          "xlsx"
+        ]
+      },
+      "relevant_document_ids": [
+        "3b1f53ca-3d77-464e-9eda-069c7140f705"
+      ],
+      "relevant_filenames": [
+        "Northstar_University_Program_Data.xlsx"
+      ],
+      "relevant_chunk_ids": []
+    },
+    {
+      "query": "Which documents are mandatory for the MSCS application?",
+      "category": "spreadsheet",
+      "notes": null,
+      "filters": {
+        "file_types": [
+          "xlsx"
+        ]
+      },
+      "relevant_document_ids": [
+        "3b1f53ca-3d77-464e-9eda-069c7140f705"
+      ],
+      "relevant_filenames": [
+        "Northstar_University_Program_Data.xlsx"
+      ],
+      "relevant_chunk_ids": []
+    },
+    {
+      "query": "What is the maximum file size allowed for the project portfolio?",
+      "category": "spreadsheet",
+      "notes": null,
+      "filters": {
+        "file_types": [
+          "xlsx",
+          "pdf"
+        ]
+      },
+      "relevant_document_ids": [
+        "2c042ee3-3fbe-401f-b27f-a8422989c403",
+        "3b1f53ca-3d77-464e-9eda-069c7140f705"
+      ],
+      "relevant_filenames": [
+        "Northstar_University_Program_Data.xlsx",
+        "Scanned_Admission_Notice.pdf"
+      ],
+      "relevant_chunk_ids": []
+    },
+    {
+      "query": "Locate the admission checklist shown in the uploaded image and identify the required documents.",
+      "category": "ocr",
+      "notes": null,
+      "filters": {
+        "file_types": [
+          "png"
+        ]
+      },
+      "relevant_document_ids": [
+        "a04e3ddb-7341-4cb3-a7a6-f04f1ec3b3a5"
+      ],
+      "relevant_filenames": [
+        "Admission_Checklist.png"
+      ],
+      "relevant_chunk_ids": []
+    },
+    {
+      "query": "Find the scanned admission notice that mentions the portfolio submission deadline and maximum file size.",
+      "category": "ocr",
+      "notes": null,
+      "filters": {
+        "file_types": [
+          "pdf"
+        ]
+      },
+      "relevant_document_ids": [
+        "2c042ee3-3fbe-401f-b27f-a8422989c403"
+      ],
+      "relevant_filenames": [
+        "Scanned_Admission_Notice.pdf"
+      ],
+      "relevant_chunk_ids": []
+    },
+    {
+      "query": "What is the deadline for submitting the scholarship application?",
+      "category": "factual",
+      "notes": null,
+      "filters": {
+        "file_types": [
+          "docx",
+          "xlsx"
+        ]
+      },
+      "relevant_document_ids": [
+        "3b1f53ca-3d77-464e-9eda-069c7140f705",
+        "7bc35a05-df3d-4d28-bfe1-4c749ed5b3c7"
+      ],
+      "relevant_filenames": [
+        "Northstar_University_Program_Data.xlsx",
+        "Scholarship_Policy.docx"
+      ],
+      "relevant_chunk_ids": []
+    },
+    {
+      "query": "Compare the number of recommendation letters required for admission and for the scholarship application.",
+      "category": "cross_document",
+      "notes": null,
+      "filters": {
+        "file_types": [
+          "pdf",
+          "docx",
+          "xlsx"
+        ]
+      },
+      "relevant_document_ids": [
+        "29ce3f37-8ec3-4e21-b008-0b18dccb2f1e",
+        "3b1f53ca-3d77-464e-9eda-069c7140f705",
+        "7bc35a05-df3d-4d28-bfe1-4c749ed5b3c7"
+      ],
+      "relevant_filenames": [
+        "MSCS_Admission_Guide.pdf",
+        "Northstar_University_Program_Data.xlsx",
+        "Scholarship_Policy.docx"
+      ],
+      "relevant_chunk_ids": []
+    },
+    {
+      "query": "What is the difference between the application processing fee and the scholarship benefit?",
+      "category": "cross_document",
+      "notes": null,
+      "filters": {
+        "file_types": [
+          "pdf",
+          "docx",
+          "xlsx"
+        ]
+      },
+      "relevant_document_ids": [
+        "29ce3f37-8ec3-4e21-b008-0b18dccb2f1e",
+        "3b1f53ca-3d77-464e-9eda-069c7140f705",
+        "7bc35a05-df3d-4d28-bfe1-4c749ed5b3c7"
+      ],
+      "relevant_filenames": [
+        "MSCS_Admission_Guide.pdf",
+        "Northstar_University_Program_Data.xlsx",
+        "Scholarship_Policy.docx"
+      ],
+      "relevant_chunk_ids": []
+    },
+    {
+      "query": "Find the text file that describes Precision at K, Recall at K, and Mean Reciprocal Rank.",
+      "category": "factual",
+      "notes": null,
+      "filters": {
+        "file_types": [
+          "txt"
+        ]
+      },
+      "relevant_document_ids": [
+        "9b50cc99-81f5-4a5b-9ce0-f0dfe364a42d"
+      ],
+      "relevant_filenames": [
+        "Research_Program_Overview.txt"
+      ],
+      "relevant_chunk_ids": []
+    },
+    {
+      "query": "When does the Fall 2027 program begin?",
+      "category": "factual",
+      "notes": null,
+      "filters": {
+        "file_types": [
+          "txt",
+          "pdf",
+          "xlsx"
+        ]
+      },
+      "relevant_document_ids": [
+        "29ce3f37-8ec3-4e21-b008-0b18dccb2f1e",
+        "3b1f53ca-3d77-464e-9eda-069c7140f705",
+        "94431de2-ac4f-4e41-962f-1992a44bab0c"
+      ],
+      "relevant_filenames": [
+        "MSCS_Admission_Guide.pdf",
+        "Northstar_University_Program_Data.xlsx",
+        "University_FAQ.txt"
+      ],
+      "relevant_chunk_ids": []
+    },
+    {
+      "query": "What is the application fee for the Master of Data Science program?",
+      "category": "spreadsheet",
+      "notes": null,
+      "filters": {
+        "file_types": [
+          "xlsx"
+        ]
+      },
+      "relevant_document_ids": [
+        "3b1f53ca-3d77-464e-9eda-069c7140f705"
+      ],
+      "relevant_filenames": [
+        "Northstar_University_Program_Data.xlsx"
+      ],
+      "relevant_chunk_ids": []
+    },
+    {
+      "query": "Which scholarship has the highest tuition waiver and what CGPA is required?",
+      "category": "spreadsheet",
+      "notes": null,
+      "filters": {
+        "file_types": [
+          "xlsx"
+        ]
+      },
+      "relevant_document_ids": [
+        "3b1f53ca-3d77-464e-9eda-069c7140f705"
+      ],
+      "relevant_filenames": [
+        "Northstar_University_Program_Data.xlsx"
+      ],
+      "relevant_chunk_ids": []
+    }
+  ]
+}
