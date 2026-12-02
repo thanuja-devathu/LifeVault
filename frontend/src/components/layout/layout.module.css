@@ -1,0 +1,147 @@
+.shell {
+  display: grid;
+  grid-template-columns: var(--sidebar-width) 1fr;
+  min-height: 100%;
+}
+.sidebar {
+  background: var(--color-sidebar);
+  border-right: 1px solid var(--color-border);
+  padding: 20px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 8px;
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--color-text);
+}
+.brand svg {
+  color: var(--color-accent);
+}
+.nav {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.navLink {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 9px 12px;
+  border-radius: var(--radius-sm);
+  color: var(--color-text);
+  font-weight: 500;
+}
+.navLink:hover {
+  background: var(--color-accent-soft);
+  text-decoration: none;
+}
+.navLinkActive {
+  background: var(--color-accent-soft);
+  color: var(--color-accent-text);
+  font-weight: 650;
+}
+.navLinkActive svg {
+  color: var(--color-accent);
+}
+.storage {
+  display: block;
+  margin-top: auto;
+  padding: 0 8px;
+  font-size: 12px;
+  color: var(--color-text-muted);
+}
+.storage:hover {
+  color: var(--color-text);
+  text-decoration: none;
+}
+.bar {
+  height: 6px;
+  border-radius: 999px;
+  background: var(--color-border);
+  overflow: hidden;
+  margin-top: 6px;
+}
+.barFill {
+  height: 100%;
+  background: var(--color-accent);
+}
+.main {
+  min-width: 0;
+  padding: 32px 40px 48px;
+}
+.content {
+  max-width: var(--content-max);
+  margin: 0 auto;
+}
+.viewerShell {
+  height: 100dvh;
+  min-height: 0;
+  grid-template-rows: minmax(0, 1fr);
+  overflow: clip;
+}
+.viewerShell .sidebar {
+  height: 100%;
+  overflow-y: auto;
+}
+.viewerShell .main {
+  min-height: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+  padding-bottom: 24px;
+}
+@media (min-width: 961px) and (min-height: 550px) {
+  .viewerShell .main {
+    overflow: clip;
+  }
+  .viewerShell .content {
+    height: 100%;
+  }
+}
+.gate {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+@media (max-width: 860px) {
+  .shell {
+    grid-template-columns: 1fr;
+  }
+  .sidebar {
+    position: static;
+    height: auto;
+    flex-direction: row;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 10px 12px;
+    gap: 8px;
+  }
+  .nav {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+  .storage {
+    display: none;
+  }
+  .main {
+    padding: 20px 16px 40px;
+  }
+  .viewerShell {
+    grid-template-rows: minmax(0, auto) minmax(0, 1fr);
+  }
+  .viewerShell .sidebar {
+    height: auto;
+    max-height: 40dvh;
+  }
+}

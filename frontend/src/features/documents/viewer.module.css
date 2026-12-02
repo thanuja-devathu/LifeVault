@@ -1,0 +1,409 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.back {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--color-text-muted);
+  min-width: 0;
+}
+.crumbCurrent {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: var(--color-text);
+  font-weight: 600;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+.headerText {
+  flex: 1;
+  min-width: 220px;
+}
+.title {
+  font-size: 22px;
+  overflow-wrap: anywhere;
+}
+.meta {
+  color: var(--color-text-muted);
+  margin-top: 2px;
+}
+.headerActions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 320px;
+  gap: 20px;
+  align-items: start;
+}
+@media (max-width: 960px) {
+  .layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+.preview,
+.panel {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  padding: 16px;
+  min-width: 0;
+}
+.panel {
+  padding: 0;
+  overflow: hidden;
+}
+.panel > div[role='tabpanel'] {
+  padding: 16px;
+}
+.preview,
+.panel > div[role='tabpanel'],
+.matchList,
+.sheetTabs,
+.tableScroll {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-text-faint) transparent;
+}
+@media (min-width: 961px) and (min-height: 550px) {
+  .page {
+    height: 100%;
+    min-height: 0;
+  }
+  .layout {
+    flex: 1;
+    min-height: 0;
+    grid-template-rows: minmax(0, 1fr);
+    align-items: stretch;
+  }
+  .preview {
+    overflow: auto;
+    overscroll-behavior: contain;
+  }
+  .panel {
+    display: flex;
+    flex-direction: column;
+    overflow: clip;
+  }
+  .panel > div[role='tabpanel'] {
+    min-height: 0;
+    flex: 1;
+    overflow: auto;
+    overscroll-behavior: contain;
+  }
+  .panel > div[role='tabpanel']:has(> .matches),
+  .preview:has(> .table, > .pdf) {
+    overflow: clip;
+  }
+  .matches,
+  .table,
+  .pdf {
+    height: 100%;
+  }
+  .matchList,
+  .tableScroll,
+  .pdfFrame {
+    flex: 1;
+  }
+  .matches .matchList,
+  .table .tableScroll {
+    min-height: 0;
+    max-height: none;
+  }
+  .pdf .pdfFrame {
+    min-height: 0;
+    height: auto;
+  }
+}
+
+.tabs {
+  display: flex;
+  flex-shrink: 0;
+  border-bottom: 1px solid var(--color-border);
+}
+.tab {
+  flex: 1;
+  padding: 12px;
+  background: none;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--color-text-muted);
+}
+.tabActive {
+  color: var(--color-accent-text);
+  border-bottom-color: var(--color-accent);
+}
+
+/* details */
+.details {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+.detailList {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.detailRow dt {
+  font-size: 12px;
+  color: var(--color-text-muted);
+}
+.detailRow dd {
+  margin: 0;
+  font-weight: 500;
+  overflow-wrap: anywhere;
+}
+.sectionTitle {
+  margin-bottom: 8px;
+  font-size: 13px;
+  color: var(--color-text-muted);
+}
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.chipLink:hover {
+  text-decoration: none;
+}
+.summary {
+  line-height: 1.55;
+}
+.notes {
+  margin: 0;
+  padding-left: 16px;
+}
+.failure {
+  padding: 12px;
+  border-radius: var(--radius-sm);
+  background: var(--color-danger-soft);
+  color: var(--color-danger);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+}
+
+/* matches */
+.matches {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.searchForm {
+  display: flex;
+  flex-shrink: 0;
+  gap: 8px;
+}
+.searchForm input {
+  min-width: 0;
+}
+.matchList {
+  list-style: none;
+  margin: 0;
+  padding: 0 4px 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-block-size: min(55dvh, 480px);
+  overflow: auto;
+  overscroll-behavior-y: contain;
+  scrollbar-gutter: stable;
+}
+.match {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  text-align: left;
+  padding: 10px 12px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background: var(--color-surface);
+  cursor: pointer;
+}
+.match:hover {
+  background: var(--color-surface-muted);
+}
+.match:focus-visible {
+  outline-offset: -2px;
+}
+.matchActive {
+  border-color: var(--color-accent);
+  background: var(--color-accent-soft);
+}
+.matchLabel {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--color-accent-text);
+}
+.snippet {
+  font-size: 13px;
+  color: var(--color-text);
+  overflow-wrap: anywhere;
+}
+
+/* pdf */
+.pdf {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.pdfToolbar,
+.tableFooter {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.toolbarGroup {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+.pdfFrame {
+  width: 100%;
+  height: 72vh;
+  min-height: 420px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background: var(--color-surface-muted);
+}
+.pdfNote {
+  font-size: 12px;
+  color: var(--color-text-faint);
+}
+
+/* image */
+.image {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.imageEl {
+  max-width: 100%;
+  max-height: 70vh;
+  align-self: center;
+  object-fit: contain;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-border);
+}
+
+/* text blocks */
+.blocks {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.block {
+  padding: 8px 12px;
+  border-left: 3px solid transparent;
+  border-radius: var(--radius-sm);
+}
+.blockActive {
+  border-left-color: var(--color-accent);
+  background: var(--color-accent-soft);
+}
+.blockHeading {
+  font-size: 17px;
+  margin-bottom: 4px;
+}
+.blockText {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  line-height: 1.6;
+}
+.blockLabel {
+  display: block;
+  margin-top: 4px;
+  font-size: 11px;
+  color: var(--color-text-faint);
+}
+
+/* table */
+.table {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.sheetTabs {
+  display: flex;
+  flex-shrink: 0;
+  gap: 6px;
+  overflow-x: auto;
+  /* contains absolutely positioned children (e.g. .sr-only) so they are clipped, not page-widening */
+  position: relative;
+  border-bottom: 1px solid var(--color-border);
+}
+.sheetTab {
+  padding: 8px 14px;
+  background: none;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  cursor: pointer;
+  white-space: nowrap;
+  color: var(--color-text-muted);
+  font-weight: 600;
+}
+.sheetTabActive {
+  color: var(--color-accent-text);
+  border-bottom-color: var(--color-accent);
+}
+.tableScroll {
+  overflow: auto;
+  overscroll-behavior: contain;
+  max-height: 65vh;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+}
+.grid {
+  width: 100%;
+  font-size: 13px;
+}
+.grid th,
+.grid td {
+  padding: 6px 10px;
+  border-bottom: 1px solid var(--color-border);
+  text-align: left;
+  vertical-align: top;
+}
+.grid thead th {
+  position: sticky;
+  top: 0;
+  background: var(--color-surface-muted);
+  z-index: 1;
+  white-space: nowrap;
+}
+.rowNum {
+  width: 1%;
+  color: var(--color-text-faint);
+  text-align: right !important;
+  font-weight: 500;
+  white-space: nowrap;
+}
+.rowActive td,
+.rowActive th {
+  background: var(--color-highlight);
+  color: var(--color-text);
+}
