@@ -39,7 +39,11 @@ ingestion, collection management, hybrid search, citation-backed
 question answering, retrieval analytics using labelled datasets,
 and system configuration.
 
-VIDEO_ATTACHMENT_URL
+
+
+https://github.com/user-attachments/assets/35d7fe29-19fa-46e7-b4f7-0abab98cce62
+
+
 
 The embedded video is compressed for convenient playback.
 Both the original and compressed recordings are available
